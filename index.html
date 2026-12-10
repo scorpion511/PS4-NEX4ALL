@@ -1013,6 +1013,7 @@
         });
     </script>
         <!-- MATRIX ANIMATION -->
+        <!-- MATRIX ANIMATION (PS4-OPTIMIZED) -->
     <script>
     (function() {
       var canvas = document.getElementById("matrix");
@@ -1021,27 +1022,31 @@
 
       var cols = 0;
       var drops = [];
+      var isPaused = false;
+      var matrixTimer = null;
 
-      var CHARS =
-        "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+      var CHARS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
       function resizeMatrix() {
         canvas.width = window.innerWidth;
         canvas.height = window.innerHeight;
-        cols = Math.floor(canvas.width / 16);
+        cols = Math.floor(canvas.width / 32);
         drops = [];
         for (var i = 0; i < cols; i++) {
-          drops[i] = Math.random() * -50;
+          drops[i] = Math.random() * -30;
         }
       }
 
       function drawMatrix() {
-        ctx.fillStyle = "rgba(0,0,0,0.08)";
+        if (isPaused) return;
+
+        ctx.fillStyle = "rgba(0,0,0,0.12)";
         ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.font = "14px monospace";
 
         for (var i = 0; i < cols; i++) {
           var ch = CHARS[Math.floor(Math.random() * CHARS.length)];
-          var y = drops[i] * 16;
+          var y = drops[i] * 24;
 
           if (Math.random() < 0.04) {
             ctx.fillStyle = "#ff1a1a";
@@ -1051,29 +1056,45 @@
             ctx.fillStyle = Math.random() < 0.15 ? "#00ff41" : "#007722";
           }
 
-          ctx.font = "14px Consolas, monospace";
-          ctx.fillText(ch, i * 16, y);
+          ctx.fillText(ch, i * 32, y);
 
-          if (y > canvas.height && Math.random() > 0.975) {
+          if (y > canvas.height && Math.random() > 0.96) {
             drops[i] = 0;
           }
 
-          drops[i] += 0.5;
+          drops[i] += 0.6;
+        }
+      }
+
+      function pauseMatrixForJailbreak() {
+        isPaused = true;
+        if (matrixTimer) {
+          clearInterval(matrixTimer);
+          matrixTimer = null;
         }
       }
 
       resizeMatrix();
       window.addEventListener("resize", resizeMatrix);
-      setInterval(drawMatrix, 40);
+      matrixTimer = setInterval(drawMatrix, 85);
+
+      var psBtn = document.getElementById("pslogo");
+      var runBtn = document.getElementById("exploitRun");
+      if (psBtn) psBtn.addEventListener("click", pauseMatrixForJailbreak);
+      if (runBtn) runBtn.addEventListener("click", pauseMatrixForJailbreak);
+      if (sessionStorage.getItem("jailbreakNow") != null) {
+        pauseMatrixForJailbreak();
+      }
     })();
     </script>
+
+    <!-- KEEP BROWSER TAB TITLE -->
     <script>
-    setInterval(function() {
-      if (document.title !== "WELCOME TO SCORPION HACK ALL IN 1") {
+      document.title = "WELCOME TO SCORPION HACK ALL IN 1";
+      window.addEventListener("load", function() {
         document.title = "WELCOME TO SCORPION HACK ALL IN 1";
-      }
-    }, 500);
-  </script>
+      });
+    </script>
 
 </body>
 
