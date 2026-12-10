@@ -40,7 +40,7 @@
         }
     }
   </script>
-  <style>
+   <style>
     /* Fullscreen Matrix Background */
     #matrix {
       position: fixed;
@@ -59,19 +59,67 @@
       background: transparent !important;
     }
 
+    /* Fit entire Initial Screen cleanly in 1 viewport without top clipping or bottom overlap */
+    #initial-screen {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      min-height: 100vh !important;
+      height: auto !important;
+      padding: 16px 16px 40px 16px !important;
+      margin-bottom: 24px !important;
+      box-sizing: border-box !important;
+      overflow: visible !important;
+    }
+
+    /* Prevent Exploit/Payloads panels from overlapping upward over the HEN box */
+    #exploit-main-screen {
+      margin-top: 20px !important;
+      padding-top: 20px !important;
+      clear: both !important;
+    }
+
+    /* Compact PlayStation Button */
+    #ps-logo-container {
+      padding: 12px !important;
+    }
+
+    #ps-logo {
+      width: 72px !important;
+      height: 72px !important;
+      fill: #00ff41 !important;
+      filter: drop-shadow(0 0 12px rgba(0, 255, 65, 0.7));
+    }
+
+    #click-to-start-text {
+      margin-top: 6px !important;
+      font-size: 0.95rem !important;
+    }
+
+    .compatibilityMessage p {
+      margin: 2px 0 !important;
+      font-size: 0.9rem !important;
+    }
+
     /* Translucent Hacker Cards & Panels */
     #choosejb-initial, #exploit-status-panel, #payloadsSection,
     #about-popup, #settings-popup, #theme-popup, #choose-fanThreshold {
-      background: rgba(4, 14, 16, 0.85) !important;
+      background: rgba(4, 14, 16, 0.88) !important;
       border: 1px solid rgba(0, 247, 255, 0.45) !important;
       box-shadow: 0 0 20px rgba(0, 247, 255, 0.15) !important;
       backdrop-filter: blur(4px);
     }
 
-    /* PlayStation Button Glow */
-    #ps-logo {
-      fill: #00ff41 !important;
-      filter: drop-shadow(0 0 12px rgba(0, 255, 65, 0.7));
+    /* Compact HEN Selector Card */
+    #choosejb-initial {
+      padding: 10px 18px !important;
+      margin-top: 6px !important;
+    }
+
+    #choosejb-initial h3 {
+      margin-bottom: 8px !important;
+      font-size: 0.95rem !important;
     }
 
     /* Action Buttons: Matrix Green with Cyan Border & Red Hover */
@@ -91,7 +139,8 @@
     /* Scorpion Logo Circle, Didi & Miro Banner, Cyan Title Bar & Designer Badge */
     .scorpion-header {
       text-align: center;
-      margin-bottom: 18px;
+      margin-top: 8px;
+      margin-bottom: 10px;
       z-index: 2;
       display: flex;
       flex-direction: column;
@@ -99,12 +148,12 @@
     }
 
     .scorpion-logo-circle {
-      width: 115px;
-      height: 115px;
-      margin: 0 auto 14px auto;
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 8px auto;
       border-radius: 50%;
-      border: 3px solid #00f7ff;
-      box-shadow: 0 0 15px #00f7ff, 0 0 30px rgba(0, 247, 255, 0.75), inset 0 0 12px rgba(0, 247, 255, 0.5);
+      border: 2.5px solid #00f7ff;
+      box-shadow: 0 0 14px #00f7ff, 0 0 26px rgba(0, 247, 255, 0.75), inset 0 0 10px rgba(0, 247, 255, 0.5);
       object-fit: cover;
       background-color: #020a10;
     }
@@ -114,12 +163,12 @@
       background: rgba(2, 16, 22, 0.9);
       border: 1px solid #ff1a1a;
       color: #ffffff;
-      padding: 6px 18px;
+      padding: 4px 14px;
       border-radius: 999px;
-      font-size: 0.95rem;
-      letter-spacing: 1.5px;
-      margin-bottom: 12px;
-      box-shadow: 0 0 12px rgba(255, 26, 26, 0.45);
+      font-size: 0.8rem;
+      letter-spacing: 1.2px;
+      margin-bottom: 8px;
+      box-shadow: 0 0 10px rgba(255, 26, 26, 0.45);
     }
 
     .didi-miro-banner span {
@@ -127,26 +176,26 @@
       font-weight: bold;
     }
 
-    /* Glowing Cyan Title Box matching your main hub */
+    /* Glowing Cyan Title Box */
     .scorpion-main-title {
-      font-size: clamp(1.3rem, 3.2vw, 2.3rem);
+      font-size: clamp(1.05rem, 2.4vw, 1.75rem);
       font-weight: 800;
       color: #ffffff;
       background: rgba(2, 22, 30, 0.88);
       border: 2px solid #00f7ff;
       border-radius: 10px;
-      padding: 10px 26px;
-      letter-spacing: 2px;
+      padding: 6px 20px;
+      letter-spacing: 1.8px;
       text-shadow: 0 0 10px #00f7ff, 0 0 20px rgba(0, 247, 255, 0.6);
-      box-shadow: 0 0 18px rgba(0, 247, 255, 0.5), inset 0 0 12px rgba(0, 247, 255, 0.25);
+      box-shadow: 0 0 16px rgba(0, 247, 255, 0.5), inset 0 0 10px rgba(0, 247, 255, 0.25);
       margin: 0;
     }
 
     .ahmed-credit {
-      margin-top: 10px;
-      font-size: 0.95rem;
+      margin-top: 6px;
+      font-size: 0.82rem;
       color: #a3e6b5;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.2px;
     }
 
     .ahmed-credit span {
@@ -154,11 +203,12 @@
       font-weight: bold;
       border: 1px solid rgba(0, 247, 255, 0.6);
       background: rgba(0, 247, 255, 0.1);
-      padding: 2px 10px;
+      padding: 1px 8px;
       border-radius: 4px;
       text-shadow: 0 0 8px rgba(0, 247, 255, 0.6);
     }
   </style>
+
 </head>
 
 
@@ -830,10 +880,6 @@
                         <input type="radio" name="colorTheme" value="vibrant" onchange="setTheme(this.value);">
                         <p id="vibrantColor">Vibrant</p>
                     </label>
-                    <label class="flex items-center text-white/80">
-                        <input type="radio" name="colorTheme" value="catppuccino" onchange="setTheme(this.value);">
-                        <p id="catppuccinoColor">Catppuccino</p>
-                    </label>
                 </div>
             </div>
             <button onclick="themePopup()"
@@ -1021,6 +1067,14 @@
       setInterval(drawMatrix, 40);
     })();
     </script>
+    <script>
+    setInterval(function() {
+      if (document.title !== "WELCOME TO SCORPION HACK ALL IN 1") {
+        document.title = "WELCOME TO SCORPION HACK ALL IN 1";
+      }
+    }, 500);
+  </script>
+
 </body>
 
 </html>
