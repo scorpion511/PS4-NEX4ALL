@@ -33,8 +33,6 @@ CACHE:
 ../../../includes/js/languages/pt-br.js
 ../../../includes/js/languages/vi-vn.js
 ../../../includes/js/languages/idn.js
-../../../includes/assets/icons/webkitty.svg
-../../../includes/assets/icons/favicon.ico
 ../../../includes/js/deliverPayload.js
 ../../../includes/payloads/Bins/WebRTE.bin
 ../../../includes/payloads/Bins/np-fake-signin-ps4.elf
