@@ -41,38 +41,6 @@
     }
   </script>
    <style>
-    /* Fullscreen Matrix Background */
-    #matrix {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 0;
-      pointer-events: none;
-    }
-
-    /* Keep UI above the Matrix canvas */
-    .mainContainer, #initial-screen, #exploit-main-screen {
-      position: relative;
-      z-index: 1;
-      background: transparent !important;
-    }
-
-    /* Fit entire Initial Screen cleanly in 1 viewport without top clipping or bottom overlap */
-    #initial-screen {
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: center !important;
-      justify-content: center !important;
-      min-height: 100vh !important;
-      height: auto !important;
-      padding: 16px 16px 40px 16px !important;
-      margin-bottom: 24px !important;
-      box-sizing: border-box !important;
-      overflow: visible !important;
-    }
-
     /* Prevent Exploit/Payloads panels from overlapping upward over the HEN box */
     #exploit-main-screen {
       margin-top: 20px !important;
@@ -213,7 +181,6 @@
 
 
 <body class="bg-gray-900 text-white">
-    <canvas id="matrix"></canvas>
     <main class="mainContainer">
         <section id="initial-screen" class="relative flex flex-col items-center justify-center min-h-screen p-6 transition-opacity duration-700
             opacity-100">
@@ -1012,81 +979,7 @@
             }
         });
     </script>
-        <!-- MATRIX ANIMATION -->
-        <!-- MATRIX ANIMATION (PS4-OPTIMIZED) -->
-    <script>
-    (function() {
-      var canvas = document.getElementById("matrix");
-      if (!canvas) return;
-      var ctx = canvas.getContext("2d");
-
-      var cols = 0;
-      var drops = [];
-      var isPaused = false;
-      var matrixTimer = null;
-
-      var CHARS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-
-      function resizeMatrix() {
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        cols = Math.floor(canvas.width / 32);
-        drops = [];
-        for (var i = 0; i < cols; i++) {
-          drops[i] = Math.random() * -30;
-        }
-      }
-
-      function drawMatrix() {
-        if (isPaused) return;
-
-        ctx.fillStyle = "rgba(0,0,0,0.12)";
-        ctx.fillRect(0, 0, canvas.width, canvas.height);
-        ctx.font = "14px monospace";
-
-        for (var i = 0; i < cols; i++) {
-          var ch = CHARS[Math.floor(Math.random() * CHARS.length)];
-          var y = drops[i] * 24;
-
-          if (Math.random() < 0.04) {
-            ctx.fillStyle = "#ff1a1a";
-          } else if (Math.random() < 0.08) {
-            ctx.fillStyle = "#ffffff";
-          } else {
-            ctx.fillStyle = Math.random() < 0.15 ? "#00ff41" : "#007722";
-          }
-
-          ctx.fillText(ch, i * 32, y);
-
-          if (y > canvas.height && Math.random() > 0.96) {
-            drops[i] = 0;
-          }
-
-          drops[i] += 0.6;
-        }
-      }
-
-      function pauseMatrixForJailbreak() {
-        isPaused = true;
-        if (matrixTimer) {
-          clearInterval(matrixTimer);
-          matrixTimer = null;
-        }
-      }
-
-      resizeMatrix();
-      window.addEventListener("resize", resizeMatrix);
-      matrixTimer = setInterval(drawMatrix, 85);
-
-      var psBtn = document.getElementById("pslogo");
-      var runBtn = document.getElementById("exploitRun");
-      if (psBtn) psBtn.addEventListener("click", pauseMatrixForJailbreak);
-      if (runBtn) runBtn.addEventListener("click", pauseMatrixForJailbreak);
-      if (sessionStorage.getItem("jailbreakNow") != null) {
-        pauseMatrixForJailbreak();
-      }
-    })();
-    </script>
+       
 
     <!-- KEEP BROWSER TAB TITLE -->
     <script>
