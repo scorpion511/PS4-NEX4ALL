@@ -1,201 +1,56 @@
-<div align="center">
+# 🦂 PS4-NEX4ALL — Scorpion Edition
 
-# WebKitty
+**PS4-NEX4ALL** is an all-in-one PS4 exploit host and payload launcher maintained by **Scorpion** (`scorpion511`), built around **nexHEN** to provide a fast, stable, and unified homebrew experience across supported PlayStation 4 firmwares.
 
-<img src="includes/assets/icons/webkitty.svg" width="220" alt="WebKitty Logo">
-
-**A modular collection of WebKit-based exploit chains for the PlayStation 4.**
-
-*(Formerly known as PSFree Enhanced)*
-
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
-[![GitHub issues](https://img.shields.io/github/issues/ArabPixel/WebKitty)](https://github.com/ArabPixel/WebKitty/issues)
-[![GitHub stars](https://img.shields.io/github/stars/ArabPixel/WebKitty)](https://github.com/ArabPixel/WebKitty/stargazers)
-
-[Features](#features) • [Firmware Compatibility](#supported-by-this-repository) • [Deployment](#deployment--hosting) • [Screenshots](#screenshots) • [Contributing](#contribution) • [Credits](#credits)
-
-</div>
+🔗 **Live Host:** [https://scorpion511.github.io/scorp](https://scorpion511.github.io/scorp)  
+📦 **Repository:** [https://github.com](https://github.com)
 
 ---
 
-## Features
+## ✨ Features
 
-### Core Exploit & Execution
-- **Auto-detection:** Automatically detects console type and firmware version.
-- **WebKit Exploits:** Entry point via the console's web browser.
-- **Kernel Exploits:** Escalates privileges to kernel level.
-- **Payload Loader:** After successful kernel exploitation, payloads or listens for incoming payloads on port `9020`.
-- **Barebone Jailbreak Experience option:** Executes the exploit in a minimal DOM footprint and automatically redirects back to the main page upon completion.
-- **Firmware-Based Caching:** Caches *only* what your specific firmware version requires instead of caching everything offline.
-
-### Interface & Customization
-- **Themes & Layouts:** Customizable layout modes with independent theme options.
-- **HEN Flavor Selector:** Toggle between **HEN**, **nexHEN** and **GoldHEN**, with integrated GoldHEN version selection.
-- **Descriptive Payload Selection:** Clear descriptions and unsupported payload loading protection.
-- **Multilingual Support:** Dynamic language switcher.
-
-### Advanced Local & Network Features
-Offers expanded functionality when hosted locally on a PC or PS4 using **[PS4-Websrv](https://github.com/ArabPixel/ps4-websrv)**:
-- **Network Scanner:** Ability to scan the local network to find the PS4.
-- **Remote Payload Delivery:** Send the available or custom payloads from any smart device directly to the PS4.
+- **Unified Firmware Support:** Streamlined exploit delivery across supported PS4 system versions in a single host.
+- **nexHEN Integration:** Full support for fake PKG execution, homebrew launching, and system toolbox utilities.
+- **Offline Cache Support:** Automatically caches the host to your PS4 web browser for instant offline access without an active internet connection.
+- **Essential Payloads Included:** Built-in access to FTP, BinLoader, App2USB, Dumpers, Linux Loaders, and system utilities.
+- **Lightweight & Fast UI:** Clean Scorpion-themed interface optimized for the PS4 browser to minimize memory errors and kernel panics.
 
 ---
 
-## Supported by this Repository
+## 🚀 How to Use
 
-This table indicates firmware versions for which the *current version* of this repository provides a functional and tested exploit chain.
-
-| Userland | Kernel | Firmware |
-| :--- | :---: | :--- |
-| **Have A Bad Time & <br> Stack Unitialized Read** | Bpf Double Free | 4.50 - 5.07 |
-| **Bad Hoist** | sleirsgoevy's kexploit | 6.70 - 6.72 |
-| **PSFree** | Lapse | 7.00 - 9.60 |
-| **CSSFontFace** | Lapse | 7.00 - 11.02 |
-| **CSSFontFace** | Netctrl | 9.00 - 11.02 |
-| **Wobkot (Slopkit)**      | Lapse |   9.00 - 12.02 |
-| **Wobkot (Slopkit)**      | Afterglow |   9.00 - 14.02 |
-| **Slopkit**     | Lapse  |  10.00 - 12.02 |
-| **Slopkit**     | Netctrl  |  12.50 - 13.00 |
-| **Slopkit**     | Relapse  |  12.50 - 13.52 |
-| **Slopkit**     | Afterglow  |  14.00 - 14.02 |
-| **Payload Loader** | - | 5.05 - latest |
-
----
-
-## Deployment & Hosting
-
-### Option 1: Access via Remote Host
-Open the PS4 web browser and navigate directly http://webkitty.arabpixel.net/
-> In case the above link can not be resolved or similarly, you may want to attempt to use the following mirror of WebKitty: arabpixel.gitlab.io/WebKitty
-
-### Option 2: Local Hosting (PC / PS4 Server)
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ArabPixel/WebKitty.git
+1. **Connect your PS4** to the internet (or ensure your local host server is running).
+2. Open the **PS4 Web Browser** and navigate to:
+   ```text
+   https://github.io
    ```
-2. Serve the directory using any standard Web server (e.g., Nginx, Apache, Python HTTP server, or **[PS4-Websrv](https://github.com/ArabPixel/ps4-websrv)**).
-3. Open the browser on your PS4, that's it!
+3. **Wait for Caching:** Allow the offline application cache to reach **100%**. Once complete, you can disconnect from the internet.
+4. **Select Your Firmware & Exploit:** Choose your PS4 firmware version and run the exploit.
+5. **Load nexHEN:** Inject `nexHEN` (or your preferred payload) and access **Settings > ★ nexHEN Toolbox** once loaded.
 
 ---
 
-## TODO List
-- [ ] Support lower firmwares by adding other exploits
+## 🛠️ Self-Hosting / Local Setup
 
----
+To run or modify your own copy of **PS4-NEX4ALL**:
 
-## Screenshots
-
-<details>
-<summary><b>📸 Click here to view Screenshots & Previews</b></summary>
-<br>
-
-<table align="center" style="border: none;">
-  <tr>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/default-layout-1.png" width="350" alt="Default Layout: Initial Screen">
-      <br>
-      <b>Default Layout: Initial Screen</b>
-    </td>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/default-layout-2.png" width="350" alt="Default Layout: Exploit Screen">
-      <br>
-      <b>Default Layout: Exploit Screen</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/compact-layout.png" width="350" alt="Compact Layout (Combined)">
-      <br>
-      <b>Compact Layout (Combined)</b>
-    </td>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/compact-layout-vibrant.png" width="350" alt="Compact Layout (Combined, Vibrant)">
-      <br>
-      <b>Compact Layout (Vibrant)</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/settings-vibrant.png" width="350" alt="Settings">
-      <br>
-      <b>Settings</b>
-    </td>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/about-vibrant.png" width="350" alt="About">
-      <br>
-      <b>About</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/customization-vibrant.png" width="350" alt="Customization">
-      <br>
-      <b>Customization</b>
-    </td>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/about-catppuccino.png" width="350" alt="About Catppuccino">
-      <br>
-      <b>About Catppuccino</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/catppuccino-layout-1.png" width="350" alt="Catppuccino">
-      <br>
-      <b>Catppuccino: Initial Screen</b>
-    </td>
-    <td align="center" style="border: none;">
-      <img src="includes/assets/showcase/catppuccino-layout-2.png" width="350" alt="Catppuccino">
-      <br>
-      <b>Catppuccino: Exploit Screen</b>
-    </td>
-  </tr>
-</table>
-
-</details>
-
----
-
-## Contribution
-
-You can contribute to WebKitty by:
-- Creating pull requests for new translations in the [`languages` folder](includes/js/languages).
-- Modifying, updating, or implementing new host features.
-- Reporting bugs or suggesting enhancements via [issues](https://github.com/ArabPixel/WebKitty/issues/new).
-- In case your PR has edits inside `jailbreak.js` file, do not forget to generate `jailbreak-legacy.js` by typing
-```
-npm install # in case you didn't install them already.
-npm run build
+```bash
+git clone https://github.com
+cd PS4-NEX4ALL
 ```
 
-> **Important:** If your PR includes a new file, don't forget to add it to the respective firmware-based manifest files!
+Serve the directory using any local HTTP server (such as Python, Node.js, or an ESP8266/ESP32 board) and point your PS4 browser to your host IP.
 
 ---
 
-## Copyright and Authors
+## ⚠️ Disclaimer
 
-AGPL-3.0-or-later (see [LICENSE](LICENSE)). Part of this repo belongs to the group `anonymous`. We refer to anonymous contributors as "anonymous" as well.
+This project is intended strictly for **educational, research, and legitimate homebrew purposes**. Neither **Scorpion** (`scorpion511`) nor the contributors are responsible for any damage, data loss, or console bans resulting from misuse. Always double-check your firmware version before running any exploit.
 
 ---
 
-## Credits in no particular order
-- **abc:** For PSFree userland and Lapse kernel exploits.
-- **Al-Azif:** For the modular (multi-file) PSFree Lapse and AIO workaround implementations.
-- **anonymous:** For PS4 firmware kernel dumps.
-- **Dr.Yenyen:** For intensive multi-firmware testing.
-- **Egycnq:** Porting Netctrl to slopkit.
-- **Feyzee61:** For the PSFree lapse bundle (single file) and 6.7x exploit implementations.
-- **Fire30:** For Bad Hoist userland exploit.
-- **GattoDev:** For the WebKitty logo.
-- **Jordy and Sonic-Iso:** Original Slopkit project.
-- **Nathan Fargo and ufm42:** For CSSFontFace userland exploit.
-- **Payload developers:** For their payloads.
-- **Nazky:** For being the first host I took a peek at.
-- **qwertyoruiopz:** for BPF Double Free
-- **Raw Game:** For implementing a PS4 port for the Slopkit Lapse and Netctrl and also SlopKit Relapse.
-- **sleirsgoevy:** For 6.7x kernel exploit. 
-- **TheFlow:** For Netctrl kernel exploit.
-- **ufm42:** For CSSFontFace Netctrl and Lapse and Wobkot Lapse and Afterglow implementations.
-- **m0zz:** For slopkit afterglow implementation
+## 🙏 Credits & Acknowledgments
 
-Check the appropriate files for any **extra** contributors. Unless otherwise stated, everything here can also be credited to us.
+- **Scorpion ([scorpion511](https://scorpion511.github.io/scorp))** — Host maintenance, UI customization, and repository integration.
+- **nexHEN & PS4 Scene Developers** — Core HEN implementation, WebKit/kernel exploits, and community payloads.
+- 
