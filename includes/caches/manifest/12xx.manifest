@@ -6,11 +6,8 @@ CACHE:
 ../../../
 ../../../index.html
 ../../../exploit.html
-../../../includes/assets/icons/logo_scorp.png
-
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
-
 ../../../includes/css/layouts/compact.css
 ../../../includes/css/layouts/index.css
 ../../../includes/js/HENs.js
@@ -40,6 +37,7 @@ CACHE:
 ../../../includes/js/languages/pt-br.js
 ../../../includes/js/languages/vi-vn.js
 ../../../includes/js/languages/idn.js
+../../../includes/js/languages/ja.js
 ../../../includes/js/deliverPayload.js
 ../../../includes/payloads/Bins/WebRTE.bin
 ../../../includes/payloads/Bins/elfldr.bin

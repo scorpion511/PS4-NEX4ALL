@@ -1,13 +1,11 @@
 CACHE MANIFEST
 # v4
-# Generated on 2026-12-09
+# Generated on 2026-12-10
 
 CACHE:
 ../../../
 ../../../index.html
 ../../../exploit.html
-../../../includes/assets/icons/logo_scorp.png
-
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
 ../../../includes/css/layouts/compact.css
@@ -39,6 +37,7 @@ CACHE:
 ../../../includes/js/languages/pt-br.js
 ../../../includes/js/languages/vi-vn.js
 ../../../includes/js/languages/idn.js
+../../../includes/js/languages/ja.js
 ../../../includes/js/deliverPayload.js
 ../../../includes/payloads/Bins/WebRTE.bin
 ../../../includes/payloads/Bins/elfldr.bin
