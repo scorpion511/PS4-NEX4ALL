@@ -6,7 +6,6 @@
 📦 **Repository:** [https://github.com](https://github.com)
 
 ---
-
 ## ✨ Features
 
 - **Unified Firmware Support:** Streamlined exploit delivery across supported PS4 system versions in a single host.
@@ -50,6 +49,18 @@ This project is intended strictly for **educational, research, and legitimate ho
 ---
 
 ## 🙏 Credits & Acknowledgments
+
+- **Scorpion ([scorpion511](https://scorpion511.github.io/scorp))** — Host maintenance, UI customization, and repository integration.
+- **nexHEN & PS4 Scene Developers** — Core HEN implementation, WebKit/kernel exploits, and community payloads.
+
+---
+
+## 📄 License
+
+**PS4-NEX4ALL — Scorpion Edition**  
+Copyright (C) 2026 Scorpion (`scorpion511`)
+
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see the [LICENSE](LICENSE) file for details. Any modified versions hosted over a network must make their complete source code publicly available.
 
 - **Scorpion ([scorpion511](https://scorpion511.github.io/scorp))** — Host maintenance, UI customization, and repository integration.
 - **nexHEN & PS4 Scene Developers** — Core HEN implementation, WebKit/kernel exploits, and community payloads.
