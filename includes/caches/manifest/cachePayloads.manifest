@@ -5,6 +5,7 @@ CACHE MANIFEST
 CACHE:
 ../../../
 ../../../index.html
+
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
 ../../../includes/css/layouts/compact.css
