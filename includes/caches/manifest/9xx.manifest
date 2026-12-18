@@ -1,6 +1,6 @@
 CACHE MANIFEST
 # v2.7
-# Generated on 2026-12-09
+# Generated on 2026-12-17
 
 CACHE:
 ../../../
@@ -34,7 +34,6 @@ CACHE:
 ../../../includes/js/languages/vi-vn.js
 ../../../includes/js/languages/idn.js
 ../../../includes/js/languages/ja.js
-
 ../../../includes/js/deliverPayload.js
 ../../../includes/payloads/Bins/WebRTE.bin
 ../../../includes/payloads/Bins/np-fake-signin-ps4.elf
@@ -64,6 +63,7 @@ CACHE:
 ../../../includes/payloads/HEN/goldhen_v2.4b18.14.bin
 ../../../includes/payloads/HEN/goldhen_v2.4b18.8.bin
 ../../../includes/payloads/HEN/goldhen_v2.4b18.9.bin
+../../../includes/payloads/HEN/goldhen_v2.4b19.bin
 ../../../includes/payloads/HEN/goldhen_v2.4b18.10.bin
 ../../../includes/payloads/HEN/PS4HEN.bin
 ../../../includes/payloads/HEN/nexHEN-ps4.bin
