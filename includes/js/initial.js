@@ -1,11 +1,11 @@
 var autoJbInterval;
 var lastScrollY = 0;
 var lastSection = "initial";           // For custom snap scroll on the PS4
-var projectName = "SCORPION-Ahmed ESSAM";
+var projectName = "WebKitty";
 var hideUnsupportedPayloads = false;
 var defaultAutoJbTimer = 5;
 var reloadAfterJb = true;
-var commonMax = 14.04;                 // max supported paylaods
+var commonMax = 14.05;                 // max supported paylaods
 
 var user = {
   currentLanguage: storage.getString('language', 'en'),
