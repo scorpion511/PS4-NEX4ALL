@@ -49,6 +49,7 @@ CACHE:
 ../../../includes/payloads/Bins/db-rebuilder-v0.2.bin
 ../../../includes/payloads/Bins/ps4-websrv.bin
 ../../../includes/payloads/Bins/ps4debug-ng_v1.3.4.bin
+../../../includes/payloads/Bins/ps4debug-ng_v1.3.5.bin
 ../../../includes/payloads/Bins/elfldr.bin
 ../../../includes/payloads/Bins/elfldr.elf
 ../../../includes/payloads/Bins/ps4-kernel-dumper.bin
@@ -71,12 +72,6 @@ CACHE:
 ../../../includes/css/layouts/compact.css
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
-../../../includes/css/colors/catppuccino.css
-../../../includes/assets/icons/cat-paw-btns.svg
-../../../includes/assets/icons/cat-paw.svg
-../../../includes/assets/icons/peeking-cat.svg
-../../../includes/assets/icons/cat-face.svg
-../../../includes/assets/icons/favicon.ico
 ../../../src/cssfontface/workers.js
 ../../../src/cssfontface/lapse.js
 ../../../src/cssfontface/loader.js
