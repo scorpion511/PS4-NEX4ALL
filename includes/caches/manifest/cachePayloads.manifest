@@ -5,7 +5,7 @@ CACHE MANIFEST
 CACHE:
 ../../../
 ../../../index.html
-
+../../../includes/assets/icons/logo_scorp.png
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
 ../../../includes/css/layouts/compact.css
