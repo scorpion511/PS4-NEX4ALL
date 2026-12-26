@@ -9,6 +9,7 @@ CACHE:
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
 ../../../includes/css/layouts/compact.css
+../../../includes/assets/icons/logo_scorp.png
 ../../../includes/css/layouts/index.css
 ../../../includes/js/HENs.js
 ../../../includes/js/autoJbRetry.js
