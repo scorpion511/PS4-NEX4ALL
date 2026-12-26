@@ -1,6 +1,10 @@
-#ps-logo {
-    fill: #3b82f6 !important;
+#ps-logo,
+#ps-logo path {
+    fill: #00f7ff !important;
+    -webkit-filter: drop-shadow(0 0 12px rgba(0, 247, 255, 0.9));
+    filter: drop-shadow(0 0 12px rgba(0, 247, 255, 0.9));
 }
+
 
 
 #initial-screen.compact{
