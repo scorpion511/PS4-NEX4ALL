@@ -26,19 +26,7 @@
     else
         document.dir = "ltr";
 
-    // redirect to http request
-    var goToHttps = localStorage.getItem("dontHTTPS") != "1";
-    var isThisPS4 = navigator.userAgent.indexOf("PlayStation 4") !== -1;
-    var isLocalServer = /^(127\.|192\.168\.|10\.|172\.(1[6-9]|2[0-9]|3[0-1])\.)/.test(window.location.hostname);
-    var isCurrentHTTPS = window.location.protocol === 'https:';
-    if (isThisPS4 && goToHttps && !isLocalServer && isCurrentHTTPS) {
-        if (confirm("You are currently using HTTPS, which prevents loading payloads through a local bin/elf loader servers, switch to http instead? (recommended)")) {
-            window.abortLoading = true;
-            window.location.href = "http://scorpion511.github.io/PS4-NEX4ALL";
-        } else {
-            localStorage.setItem("dontHTTPS", "1");
-        }
-    }
+   
   </script>
    <style>
     /* Prevent Exploit/Payloads panels from overlapping upward over the HEN box */
