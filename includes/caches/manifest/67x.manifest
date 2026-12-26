@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# v4
+# v5
 # Generated on 2026-12-09
 
 CACHE:
@@ -7,7 +7,6 @@ CACHE:
 ../../../index.html
 ../../../exploit.html
 ../../../includes/assets/icons/logo_scorp.png
-
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
 ../../../includes/css/layouts/compact.css
