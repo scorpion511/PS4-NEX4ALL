@@ -37,7 +37,7 @@ var payloadsList = [
   {
     id: "DisableUpdates",
     name: "Disable Updates",
-    author: "Scene Collective",
+    author: "Ahmed ESSAM",
     description: "Disables automatic system software updates.",
     specificFW: "4.73 - latest",
     category: "tools",
@@ -67,7 +67,7 @@ var payloadsList = [
   {
     id: "DetectSouthbridge",
     name: "Detect Southbridge",
-    author: "ArabPixel",
+    author: "SCORPION",
     description: "Detects your PS4's Southbridge. Useful for setting up PS4 Linux.",
     specificFW: "4.73 - latest",
     category: "tools",
@@ -94,7 +94,7 @@ var payloadsList = [
   {
     id: "WebSrv",
     name: "PS4 Websrv",
-    author: "ArabPixel",
+    author: "SCORPION",
     description: "Launches a web server on port 80 on the PS4 to load payloads using external devices on the fly.",
     specificFW: "4.73 - latest",
     category: "tools",
@@ -170,7 +170,7 @@ var payloadsList = [
   {
     id: "Linux512mb",
     name: "Linux Loader 512MB (recommended)",
-    author: "ps4boot<br>ArabPixel, rmux",
+    author: "ps4boot<br>SCORPION",
     description: "Linux Loader for all consoles. Recommended - it works stable on latest kernels with Dynamic VRAM (GTT) <br>Allocates 512MB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -180,7 +180,7 @@ var payloadsList = [
   {
     id: "Linux1024mb",
     name: "Linux Loader 1GB",
-    author: "ps4boot<br>ArabPixel, rmux",
+    author: "ps4boot<br>SCORPION",
     description: "Linux Loader for all consoles. Allocates 1GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -190,7 +190,7 @@ var payloadsList = [
   {
     id: "Linux2048mb",
     name: "Linux Loader 2GB",
-    author: "ps4boot<br>ArabPixel, rmux",
+    author: "ps4boot<br>SCORPION",
     description: "Linux Loader for all consoles. Allocates 2GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -201,7 +201,7 @@ var payloadsList = [
   {
     id: "Linux2560mb",
     name: "Linux Loader 2.5GB",
-    author: "ps4boot<br>ArabPixel, rmux",
+    author: "ps4boot<br>SCORPION",
     description: "Linux Loader for all consoles. Allocates 2.5GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -212,7 +212,7 @@ var payloadsList = [
   {
     id: "Linux3072mb",
     name: "Linux Loader 3GB",
-    author: "ps4boot<br>ArabPixel, rmux",
+    author: "ps4boot<br>SCORPION, rmux",
     description: "Linux Loader for all consoles. Allocates 3GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -223,7 +223,7 @@ var payloadsList = [
   {
     id: "Linux4096mb",
     name: "Linux Loader 4GB",
-    author: "ps4boot<br>ArabPixel, rmux",
+    author: "ps4boot<br>SCORPION",
     description: "Linux Loader for all consoles. Allocates 4GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -234,7 +234,7 @@ var payloadsList = [
   {
     id: "Linux256mb",
     name: "Linux Loader 256MB",
-    author: "ps4boot<br>ArabPixel, rmux",
+    author: "ps4boot<br>SCORPION",
     description: "Linux Loader for all consoles. Allocates 256MB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -245,7 +245,7 @@ var payloadsList = [
   {
     id: "Linux128mb",
     name: "Linux Loader 128MB",
-    author: "ps4boot<br>ArabPixel, rmux",
+    author: "ps4boot<br>SCORPION",
     description: "Linux Loader for all consoles. Allocates 128MB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -256,7 +256,7 @@ var payloadsList = [
   {
     id: "PS4DebugNG",
     name: "PS4Debug-NG",
-    author: "golden, Pharaoh2k",
+    author: "SCORPION",
     description: "Next-Gen version of ps4debug for PlayStation 4",
     specificFW: "5.05 - 14.05",
     category: "advanced",
@@ -266,7 +266,7 @@ var payloadsList = [
   {
     id: "PUPDecrypt",
     name: "PUP Decrypt",
-    author: "andy-man",
+    author: "SCORPION",
     description: "Decrypt the contents of a firmware update file (PUP) on the PS4 to a USB<br>Needs an internet connection",
     specificFW: "4.73 - latest",
     category: "advanced",
@@ -276,7 +276,7 @@ var payloadsList = [
   {
     id: "ModuleDumper",
     name: "Module Dumper",
-    author: "SocraticBliss",
+    author: "SCORPION",
     description: "Dumps the decrypted modules from /system, /system_ex, /update and the root of the filesystem to a USB device.",
     specificFW: "4.73 - latest",
     category: "advanced",
@@ -286,7 +286,7 @@ var payloadsList = [
   {
     id: "KernelDumper",
     name: "Kernel Dumper",
-    author: "Eversion",
+    author: "SCORPION",
     description: "Dumps the PS4 kernel.",
     specificFW: "4.73 - latest",
     category: "advanced",
