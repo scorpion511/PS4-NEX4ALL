@@ -1,14 +1,13 @@
 var GOLDHEN_VERSIONS = {
-    'GHv2.4b19.2':  'goldhen_v2.4b19.2.bin',
+    'GHv2.4b19.3':  'goldhen_v2.4b19.3.bin',
     'GHv2.4b19':    'goldhen_v2.4b19.bin',
     'GHv2.4b18.14': 'goldhen_v2.4b18.14.bin',
     'GHv2.4b18.13': 'goldhen_v2.4b18.13.bin',
     'GHv2.4b18.12': 'goldhen_v2.4b18.12.bin',
     'GHv2.4b18.10': 'goldhen_v2.4b18.10.bin',
-    'GHv2.4b18.9':  'goldhen_v2.4b18.9.bin',
 };
 
-var GOLDHEN_DEFAULT = 'GHv2.4b19.2';
+var GOLDHEN_DEFAULT = 'GHv2.4b19.3'; // Latest
 var HEN_BASE_PATH   = './includes/payloads/HEN/';
 var DEFAULT_HEN     = "GoldHEN";
 

@@ -1,6 +1,6 @@
 CACHE MANIFEST
-# v2.4
-# Generated on 2026-12-17
+# v3.4
+# Generated on 2027-01-01
 
 CACHE:
 ../../../
@@ -48,7 +48,6 @@ CACHE:
 ../../../includes/payloads/Bins/ps4-restore.bin
 ../../../includes/payloads/Bins/db-rebuilder-v0.2.bin
 ../../../includes/payloads/Bins/ps4-websrv.bin
-../../../includes/payloads/Bins/ps4debug-ng_v1.3.4.bin
 ../../../includes/payloads/Bins/ps4debug-ng_v1.3.5.bin
 ../../../includes/payloads/Bins/elfldr.bin
 ../../../includes/payloads/Bins/elfldr.elf
@@ -62,7 +61,6 @@ CACHE:
 ../../../includes/payloads/HEN/goldhen_v2.4b18.13.bin
 ../../../includes/payloads/HEN/goldhen_v2.4b18.14.bin
 ../../../includes/payloads/HEN/goldhen_v2.4b19.bin
-../../../includes/payloads/HEN/goldhen_v2.4b18.9.bin
 ../../../includes/payloads/HEN/goldhen_v2.4b18.10.bin
 ../../../includes/payloads/HEN/PS4HEN.bin
 ../../../includes/payloads/HEN/nexHEN-ps4.bin
@@ -95,11 +93,20 @@ CACHE:
 ../../../src/kpatches/1000.bin
 ../../../src/kpatches/1050.bin
 ../../../src/slopkit/core.js
-../../../src/slopkit/core.js?v=10
 ../../../src/slopkit/int64.js
 ../../../src/slopkit/mem.js
 ../../../src/slopkit/ps4_offsets.js
 ../../../src/slopkit/rpc_worker.js
 ../../../src/slopkit/chain_lapse.js
+../../../includes/js/languages/it.js
+../../../includes/js/languages/fr.js
+../../../includes/js/languages/pl.js
+../../../includes/js/languages/sk.js
+../../../includes/payloads/HEN/goldhen_v2.4b19.3.bin
+../../../includes/css/colors/noir.css
+../../../includes/css/colors/crimson.css
+../../../includes/css/colors/matrix.css
+../../../includes/css/colors/white.css
+
 NETWORK:
 *

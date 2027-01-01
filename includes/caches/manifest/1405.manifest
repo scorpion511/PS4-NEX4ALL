@@ -1,6 +1,6 @@
 CACHE MANIFEST
-# v4
-# Generated on 2026-12-27.2
+# v5
+# Generated on 2027-01-01.2
 
 CACHE:
 ../../../
@@ -72,6 +72,15 @@ CACHE:
 ../../../src/exlpo/main.js
 ../../../src/exlpo/rpc_worker.js
 ../../../src/exlpo/f.ttf
+
+../../../includes/css/colors/noir.css
+../../../includes/css/colors/crimson.css
+../../../includes/css/colors/matrix.css
+../../../includes/css/colors/white.css
+../../../includes/js/languages/it.js
+../../../includes/js/languages/fr.js
+../../../includes/js/languages/pl.js
+../../../includes/js/languages/sk.js
 
 NETWORK:
 *

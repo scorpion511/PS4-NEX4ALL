@@ -44,7 +44,8 @@ function _jailbreak() {
           log("Loading: " + payloadPath);
 
           // barebone exploit preferred? go to exploit file
-          if (!user.bareboneJB) {
+          // bad hoist requires barebone, I am lazy to fix it to work without it.
+          if (!(user.bareboneJB || user.exploitChain === EXPLOIT_CHAINS.BADHOIST)) {
             _context.n = 2;
             break;
           }

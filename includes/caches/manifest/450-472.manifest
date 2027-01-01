@@ -1,6 +1,6 @@
 CACHE MANIFEST
-# v5
-# Generated on 2026-11-21
+# v6
+# Generated on 2027-01-01
 
 CACHE:
 ../../../
@@ -53,6 +53,15 @@ CACHE:
 ../../../src/bpf-double-free/userland.js
 ../../../src/bpf-double-free/webkitExploit_haveABadTime.js
 ../../../src/bpf-double-free/webkitExploit_stackUnitializedRead.js
+
+../../../includes/css/colors/noir.css
+../../../includes/css/colors/crimson.css
+../../../includes/css/colors/matrix.css
+../../../includes/css/colors/white.css
+../../../includes/js/languages/it.js
+../../../includes/js/languages/fr.js
+../../../includes/js/languages/pl.js
+../../../includes/js/languages/sk.js
 
 NETWORK:
 *

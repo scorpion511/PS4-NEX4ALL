@@ -37,7 +37,7 @@ var payloadsList = [
   {
     id: "DisableUpdates",
     name: "Disable Updates",
-    author: "Ahmed ESSAM",
+    author: "Scene Collective",
     description: "Disables automatic system software updates.",
     specificFW: "4.73 - latest",
     category: "tools",
@@ -67,7 +67,7 @@ var payloadsList = [
   {
     id: "DetectSouthbridge",
     name: "Detect Southbridge",
-    author: "SCORPION",
+    author: "ArabPixel",
     description: "Detects your PS4's Southbridge. Useful for setting up PS4 Linux.",
     specificFW: "4.73 - latest",
     category: "tools",
@@ -94,12 +94,12 @@ var payloadsList = [
   {
     id: "WebSrv",
     name: "PS4 Websrv",
-    author: "SCORPION",
+    author: "ArabPixel",
     description: "Launches a web server on port 80 on the PS4 to load payloads using external devices on the fly.",
     specificFW: "4.73 - latest",
     category: "tools",
     src: payloadsPath + "ps4-websrv.bin",
-    needsPayloadLoader: true,
+    needsPayloadLoader: true
   },
   {
     id: "NpFakeSignin",
@@ -168,9 +168,29 @@ var payloadsList = [
     src: payloadsPath + "ps4-app2usb.bin"
   },
   {
+    id: "user-update-unblock",
+    name: "Unblock app patches modification",
+    author: "TheVorkMan",
+    description: "Unblocks app update patch modification. Can be used if other something had blocked updates for all or separate titles.",
+    specificFW: "4.73 - latest",
+    category: "tools",
+    src: payloadsPath + "user-update-unblock.bin",
+    requiresInternet: true
+  },
+  {
+    id: "user-update-block",
+    name: "Block app patches modification",
+    author: "TheVorkMan",
+    description: "Makes update patch modification for all apps impossible. Useful for blocking automatic app updates from PSN without setting NP enviroment.<br><strong>But makes any patch installation or removal impossible unless unblocked afterwards, including an installation through Package Installer!</strong>",
+    specificFW: "4.73 - latest",
+    category: "tools",
+    src: payloadsPath + "user-update-block.bin",
+    requiresInternet: true
+  },
+  {
     id: "Linux512mb",
     name: "Linux Loader 512MB (recommended)",
-    author: "ps4boot<br>SCORPION",
+    author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Recommended - it works stable on latest kernels with Dynamic VRAM (GTT) <br>Allocates 512MB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -180,7 +200,7 @@ var payloadsList = [
   {
     id: "Linux1024mb",
     name: "Linux Loader 1GB",
-    author: "ps4boot<br>SCORPION",
+    author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 1GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -190,7 +210,7 @@ var payloadsList = [
   {
     id: "Linux2048mb",
     name: "Linux Loader 2GB",
-    author: "ps4boot<br>SCORPION",
+    author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 2GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -201,7 +221,7 @@ var payloadsList = [
   {
     id: "Linux2560mb",
     name: "Linux Loader 2.5GB",
-    author: "ps4boot<br>SCORPION",
+    author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 2.5GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -212,7 +232,7 @@ var payloadsList = [
   {
     id: "Linux3072mb",
     name: "Linux Loader 3GB",
-    author: "ps4boot<br>SCORPION, rmux",
+    author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 3GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -223,7 +243,7 @@ var payloadsList = [
   {
     id: "Linux4096mb",
     name: "Linux Loader 4GB",
-    author: "ps4boot<br>SCORPION",
+    author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 4GB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -234,7 +254,7 @@ var payloadsList = [
   {
     id: "Linux256mb",
     name: "Linux Loader 256MB",
-    author: "ps4boot<br>SCORPION",
+    author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 256MB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -245,7 +265,7 @@ var payloadsList = [
   {
     id: "Linux128mb",
     name: "Linux Loader 128MB",
-    author: "ps4boot<br>SCORPION",
+    author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 128MB VRAM.",
     specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
@@ -256,7 +276,7 @@ var payloadsList = [
   {
     id: "PS4DebugNG",
     name: "PS4Debug-NG",
-    author: "SCORPION",
+    author: "golden, Pharaoh2k",
     description: "Next-Gen version of ps4debug for PlayStation 4",
     specificFW: "5.05 - 14.05",
     category: "advanced",
@@ -264,9 +284,20 @@ var payloadsList = [
     requiresInternet: true
   },
   {
+    id: "ps4Kstuff",
+    name: "PS4-Kstuff",
+    author: "ItzJokerZz",
+    description: "A library and payload for enabling PS4-HEN's patches as a standalone.<br>Enables kernel crash log",
+    specificFW: "4.74 - latest",
+    category: "advanced",
+    src: payloadsPath + "ps4-kstuff.bin",
+    requiresPayloadServer: true,
+    requiresInternet: true
+  },
+  {
     id: "PUPDecrypt",
     name: "PUP Decrypt",
-    author: "SCORPION",
+    author: "andy-man",
     description: "Decrypt the contents of a firmware update file (PUP) on the PS4 to a USB<br>Needs an internet connection",
     specificFW: "4.73 - latest",
     category: "advanced",
@@ -276,7 +307,7 @@ var payloadsList = [
   {
     id: "ModuleDumper",
     name: "Module Dumper",
-    author: "SCORPION",
+    author: "SocraticBliss",
     description: "Dumps the decrypted modules from /system, /system_ex, /update and the root of the filesystem to a USB device.",
     specificFW: "4.73 - latest",
     category: "advanced",
@@ -286,7 +317,7 @@ var payloadsList = [
   {
     id: "KernelDumper",
     name: "Kernel Dumper",
-    author: "SCORPION",
+    author: "Eversion",
     description: "Dumps the PS4 kernel.",
     specificFW: "4.73 - latest",
     category: "advanced",
@@ -310,7 +341,8 @@ var payloadsList = [
     description: "Enabled hardware based UART without a kernel patch, persists though updates.",
     specificFW: "4.73 - latest",
     category: "advanced",
-    src: payloadsPath + "ps4-permanent-uart.bin"
+    src: payloadsPath + "ps4-permanent-uart.bin",
+    requiresInternet: true
   },
   {
     id: "RIFRenamer",
