@@ -7,10 +7,20 @@
   <title>WELCOME TO SCORPION HACK ALL IN 1</title>
   <meta name="description" content="SCORPION HACK ALL IN 1 - Designed by Ahmed Essam">
   <meta name="author" content="Ahmed Essam">
-  <link rel="icon" type="image/png" href="./includes/assets/icons/logo_scorp.png">
+    <link rel="icon" type="image/png" href="./includes/assets/icons/logo_scorp.png">
+  <script>
+    if (!localStorage.getItem('color')) {
+      localStorage.setItem('color', 'crimson');
+    }
+  </script>
   <link rel="stylesheet" id="main-stylesheet" href="">
   <link rel="stylesheet" id="color-stylesheet" href="">
-
+  <style>
+    #internetStatus { display: inline-flex; align-items: center; color: #9ca3af !important; }
+    #internetStatus svg { width: 24px; height: 24px; display: block; stroke: currentColor; }
+    #internetStatus.is-online { color: #22c55e !important; }
+    #internetStatus.is-offline { color: #ef4444 !important; }
+  </style>
   <script>
     // Prevent "Theme Flash" by applying the href before the body renders
     var savedTheme = localStorage.getItem('theme') || "index";
@@ -210,13 +220,20 @@
                         </svg>
                     </button>
                 </div>
-                <button id="updateCache"
-                    class="p-2 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors text-white/80 hover:text-white">
-                    Update Cache
-                </button>
-                       </header>
+                               </div>
+        <div class="flex items-center space-x-3 rtl:space-x-reverse">
+          <span id="internetStatus" role="status" aria-live="polite" title="Connection status">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/>
+            </svg>
+          </span>
+          <button id="updateCache" class="p-2 rounded-lg bg-gray-800 hover:bg-gray-700 text-white/80 hover:text-white">
+            Update Cache
+          </button>
+        </div>
+      </header>
+      <div class="scorpion-header">
 
-              <div class="scorpion-header">
               <img src="includes/assets/icons/logo_scorp.png" alt="Scorpion Logo" class="scorpion-logo-circle">
              <div class="didi-miro-banner">
 
@@ -602,11 +619,11 @@
             <div id="chooseGoldHEN" class="mb-4">
                 <h3 class="text-lg font-semibold mb-2" id="ghVer">GoldHEN Versions</h3>
                 <div class="radio-group space-y-2">
-                    <label class="flex items-center text-white/80">
-                        <input type="radio" name="goldhen" value="GHv2.4b19.2" onchange="setGoldHENVer(this.value);">
-                        <p>GoldHEN v2.4b19.3 - </p>
-                        <pre id="latestVer"> Latest</pre>
-                    </label>
+                               <label class="flex items-center text-white/80">
+              <input type="radio" name="goldhen" value="GHv2.4b19.3" onchange="setGoldHENVer(this.value);">
+              <p>GoldHEN v2.4b19.3 - </p>
+              <pre id="latestVer">Latest</pre>
+            </label>
                     <details>
                         <summary>Other versions</summary>
                        <label class="flex items-center text-white/80">
@@ -835,12 +852,29 @@
                         <p id="compactTheme">Compact</p>
                     </label>
                 </div>
-                <!-- Color  -->
+                 <!-- Color  -->
                 <h3 class="text-lg font-semibold mb-2" id="themeWord">Theme</h3>
-                <div class="radio-group space-y-2 flex flex-wrap" id="colors">
-                    <label class="flex items-center text-white/80">
+                <div class="radio-group grid grid-cols-2 gap-x-4 gap-y-2" id="colors">
+              <label class="flex items-center text-white/80">
                         <input type="radio" name="colorTheme" value="default" onchange="setTheme(this.value);">
                         <p id="defaultColor">Default</p>
+              
+                    </label>
+                   <label class="flex items-center text-white/80">
+                        <input type="radio" name="colorTheme" value="noir" onchange="setTheme(this.value);">
+                        <p id="noirColor">Noir</p>
+                    </label>
+                    <label class="flex items-center text-white/80">
+                        <input type="radio" name="colorTheme" value="crimson" onchange="setTheme(this.value);">
+                        <p id="crimsonColor">Crimson</p>
+                    </label>
+                    <label class="flex items-center text-white/80">
+                        <input type="radio" name="colorTheme" value="matrix" onchange="setTheme(this.value);">
+                        <p id="matrixColor">Matrix</p>
+                    </label>
+                    <label class="flex items-center text-white/80">
+                        <input type="radio" name="colorTheme" value="white" onchange="setTheme(this.value);">
+                        <p id="whiteColor">White</p>
                     </label>
                     <label class="flex items-center text-white/80">
                         <input type="radio" name="colorTheme" value="vibrant" onchange="setTheme(this.value);">
