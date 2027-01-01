@@ -1,15 +1,7 @@
-/* === CRIMSON PLAYSTATION START BUTTON === */
-#ps-logo-container {
-  background: #2b090e !important; /* Dark crimson circle */
-  border: none !important;
-  outline: none !important;
-  box-shadow: none !important;
+#ps-logo {
+  fill: #3b82f6 !important;
 }
 
-#ps-logo,
-#ps-logo path {
-  fill: #d91e36 !important; /* Bright crimson PS logo */
-}
 
 #initial-screen.compact{
     background-color: #1f2937 !important;
