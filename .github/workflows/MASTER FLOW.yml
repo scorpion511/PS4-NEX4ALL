@@ -25,7 +25,8 @@ jobs:
           git rm -rf --ignore-unmatch src/ includes/payloads/
           # Pull fresh upstream files
           git checkout upstream/main -- src/ includes/js/ includes/payloads/ includes/css/colors/ includes/css/layouts/index.css 'includes/caches/*.html' cache.html exploit.html
-          # Protect custom languages and existing color files
+          # Protect custom languages (clean-wipe extra upstream languages first) and existing color files
+          git rm -rf --ignore-unmatch includes/js/languages/
           git checkout HEAD -- includes/js/language.js includes/js/languages/
           git checkout HEAD -- includes/css/colors/default.css includes/css/colors/vibrant.css 2>/dev/null || true
           # Remove old ps4debug-ng 1.3.4 if still present
@@ -51,7 +52,7 @@ jobs:
           import glob, os, re, subprocess, datetime
 
           today = datetime.date.today().isoformat()
-          blocked = (".svg", "webkitty.svg", "favicon.ico", "catppuccino.css", "cat-", "peeking-cat.svg")
+          blocked = (".svg", "webkitty.svg", "favicon.ico", "catppuccino.css", "cat-", "peeking-cat.svg", "it.js", "fr.js", "pl.js", "sk.js")
           required_assets = (
               "../../../includes/assets/icons/logo_scorp.png",
           )
