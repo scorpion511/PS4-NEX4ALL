@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# v8
+# v9
 # Generated on 2027-01-01
 
 CACHE:
@@ -82,6 +82,8 @@ CACHE:
 ../../../includes/css/colors/matrix.css
 ../../../includes/css/colors/white.css
 ../../../includes/payloads/HEN/goldhen_v2.4b19.3.bin
+
+../../../src/badhoist/672kexploit.js
 
 NETWORK:
 *
