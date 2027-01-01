@@ -23,9 +23,9 @@ jobs:
         run: |
           # Remove old exploit/payload files first so upstream deletions mirror cleanly
           git rm -rf --ignore-unmatch src/ includes/payloads/
-          # Pull fresh upstream files
-          git checkout upstream/main -- src/ includes/js/ includes/payloads/ includes/css/colors/ includes/css/layouts/index.css 'includes/caches/*.html' cache.html exploit.html
-          # Protect custom languages (clean-wipe extra upstream languages first) and existing color files
+          # Pull fresh upstream files (index.html, cache.html, exploit.html, and index.css are NOT overwritten)
+          git checkout upstream/main -- src/ includes/js/ includes/payloads/ includes/css/colors/ 'includes/caches/*.html'
+          # Protect custom languages and existing color files (payloadsList.js WILL sync from upstream)
           git rm -rf --ignore-unmatch includes/js/languages/
           git checkout HEAD -- includes/js/language.js includes/js/languages/
           git checkout HEAD -- includes/css/colors/default.css includes/css/colors/vibrant.css 2>/dev/null || true
@@ -118,6 +118,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A src/ includes/js/ includes/payloads/ includes/css/colors/ includes/css/layouts/index.css includes/caches/ cache.html exploit.html
+          git add -A src/ includes/js/ includes/payloads/ includes/css/colors/ includes/caches/
           git diff --staged --quiet || git commit -m "Sync exploits, GoldHEN & bump Scorpion cache version"
           git push
