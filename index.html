@@ -124,22 +124,35 @@
       background-color: #020a10;
     }
 
-    .didi-miro-banner {
+        .didi-miro-banner {
       display: inline-block;
+      max-width: 94%;
       background: rgba(2, 16, 22, 0.9);
       border: 1px solid #ff1a1a;
       color: #ffffff;
-      padding: 4px 14px;
+      padding: 5px 16px;
       border-radius: 999px;
       font-size: 0.8rem;
-      letter-spacing: 1.2px;
+      letter-spacing: 1.1px;
+      line-height: 1.4;
+      text-align: center;
       margin-bottom: 8px;
       box-shadow: 0 0 10px rgba(255, 26, 26, 0.45);
+      box-sizing: border-box;
     }
 
     .didi-miro-banner span {
       color: #ff1a1a;
       font-weight: bold;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 600px) {
+      .didi-miro-banner {
+        font-size: 0.68rem;
+        padding: 4px 12px;
+        letter-spacing: 0.5px;
+      }
     }
 
     /* Glowing Cyan Title Box */
@@ -235,9 +248,9 @@
 
               <img src="includes/assets/icons/logo_scorp.png" alt="Scorpion Logo" class="scorpion-logo-circle">
              <div class="didi-miro-banner">
+  ★ WELCOME TO MY BELOVED CHILDREN: <span>Didi, Miro &amp; jojo</span> ★
+</div>
 
-                ★ WELCOME TO MY BELOVED CHILDREN: <span>DIDI &amp; MIRO</span> ★
-              </div>
               <h1 class="scorpion-main-title">WELCOME TO SCORPION HACK ALL IN 1</h1>
               <div class="ahmed-credit">Designed by <span>Ahmed Essam</span></div>
             </div>
