@@ -52,7 +52,19 @@ jobs:
           import glob, os, re, subprocess, datetime
 
           today = datetime.date.today().isoformat()
-          blocked = (".svg", "webkitty.svg", "favicon.ico", "catppuccino.css", "cat-", "peeking-cat.svg", "it.js", "fr.js", "pl.js", "sk.js")
+          blocked = (
+              ".svg",
+              "webkitty.svg",
+              "favicon.ico",
+              "catppuccino.css",
+              "cat-",
+              "peeking-cat.svg",
+              "languages/it.js",
+              "languages/fr.js",
+              "languages/pl.js",
+              "languages/sk.js",
+          )
+
           required_assets = (
               "../../../includes/assets/icons/logo_scorp.png",
           )
