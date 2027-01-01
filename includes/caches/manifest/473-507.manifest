@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# v6
+# v7
 # Generated on 2027-01-01
 
 CACHE:
@@ -83,10 +83,6 @@ CACHE:
 ../../../includes/css/colors/crimson.css
 ../../../includes/css/colors/matrix.css
 ../../../includes/css/colors/white.css
-../../../includes/js/languages/it.js
-../../../includes/js/languages/fr.js
-../../../includes/js/languages/pl.js
-../../../includes/js/languages/sk.js
 
 NETWORK:
 *

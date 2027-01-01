@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# v5
+# v6
 # Generated on 2027-01-01
 
 CACHE:
@@ -74,7 +74,6 @@ CACHE:
 ../../../src/relapse/ps4_offsets.js
 ../../../src/relapse/rpc_worker.js
 ../../../src/relapse/jb.js
-../../../src/wobkot/ps4/impl.js
 ../../../src/wobkot/ps4/afterglow.js
 ../../../src/wobkot/kernel.js
 ../../../src/wobkot/main.js
@@ -90,10 +89,6 @@ CACHE:
 ../../../includes/css/colors/crimson.css
 ../../../includes/css/colors/matrix.css
 ../../../includes/css/colors/white.css
-../../../includes/js/languages/it.js
-../../../includes/js/languages/fr.js
-../../../includes/js/languages/pl.js
-../../../includes/js/languages/sk.js
 ../../../includes/payloads/HEN/goldhen_v2.4b19.3.bin
 
 NETWORK:
